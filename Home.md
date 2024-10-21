@@ -1,3 +1,5 @@
+# MiniURL
+
 This document outlines the design and implementation of MiniURL, a simple URL shortening developed with Ruby on Rails 7.2.1, PostgreSQL for the database, and TailwindCSS for styling.
 
 ## Project Overview 
